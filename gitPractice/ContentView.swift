@@ -11,6 +11,7 @@ struct ContentView: View {
     var body: some View {
         VStack {
             Text("change 1")
+            Image("kitty")
         }
     }
 }
